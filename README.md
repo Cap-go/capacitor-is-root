@@ -199,6 +199,16 @@ Schemes that are not declared are ignored. The other checks (files of rootful an
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/capacitor-app-attest`](https://github.com/Cap-go/capacitor-app-attest) ([docs](https://capgo.app/docs/plugins/app-attest/)) — On-device root/jailbreak, Magisk/SU binary, and emulator heuristics. Client-side heuristics; combine with server-verified `capacitor-app-attest` or `capacitor-device-integrity` for defense-in-depth.
+- [`@capgo/capacitor-device-integrity`](https://github.com/Cap-go/capacitor-device-integrity) ([docs](https://capgo.app/docs/plugins/device-integrity/)) — Combine server-verified Play Integrity/App Attest/Widevine signals (`capacitor-device-integrity`) with client-side root/jailbreak & emulator checks (`capacitor-is-root`).
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`isRooted()`](#isrooted)
