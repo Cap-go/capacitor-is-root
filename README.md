@@ -197,8 +197,6 @@ No configuration is required. Optionally, the plugin can also detect a jailbreak
 
 Schemes that are not declared are ignored. The other checks (files of rootful and rootless jailbreaks, sandbox integrity, injected libraries) do not need this setting.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -208,6 +206,8 @@ Schemes that are not declared are ignored. The other checks (files of rootful an
 - [`@capgo/capacitor-device-integrity`](https://github.com/Cap-go/capacitor-device-integrity) ([docs](https://capgo.app/docs/plugins/device-integrity/)) — Combine server-verified Play Integrity/App Attest/Widevine signals (`capacitor-device-integrity`) with client-side root/jailbreak & emulator checks (`capacitor-is-root`).
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
