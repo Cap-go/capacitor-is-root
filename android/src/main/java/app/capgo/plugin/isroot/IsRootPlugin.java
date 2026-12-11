@@ -12,7 +12,7 @@ import org.json.JSONObject;
 @CapacitorPlugin(name = "IsRoot")
 public class IsRootPlugin extends Plugin {
 
-    private final String pluginVersion = "9.0.0";
+    private final String pluginVersion = "9.0.1";
 
     private final IsRoot implementation = new IsRoot();
 

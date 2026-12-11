@@ -6,7 +6,7 @@ import UIKit
 
 @objc(IsRootPlugin)
 public class IsRootPlugin: CAPPlugin, CAPBridgedPlugin {
-    private let pluginVersion: String = "9.0.0"
+    private let pluginVersion: String = "9.0.1"
     public let identifier = "IsRootPlugin"
     public let jsName = "IsRoot"
     public let pluginMethods: [CAPPluginMethod] = [
