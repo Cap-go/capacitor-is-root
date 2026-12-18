@@ -1,6 +1,9 @@
-# @capgo/capacitor-is-root
+# Capacitor Root and Jailbreak Detection Plugin
+<a id="capgocapacitor-is-root"></a>
 
 Detect rooted Android devices and jailbroken iPhones from your Capacitor app, so you can protect payments, content and accounts on compromised devices.
+
+`@capgo/capacitor-is-root` is a Capacitor plugin for iOS and Android, usable in Ionic and plain Capacitor apps. It detects jailbroken iOS devices and rooted Android devices (using RootBeer and extra heuristics); web is not meaningful and returns false.
 
 <a href="https://capgo.app/?ref=plugin_is_root"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-is-root" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
@@ -125,9 +128,12 @@ Full API reference is generated below from `src/definitions.ts`.
 
 ## Documentation
 
-The most complete doc is available here: [capgo.app/docs/plugins/is-root/](https://capgo.app/docs/plugins/is-root/)
+Read the full [Capacitor Root Detection plugin documentation](https://capgo.app/docs/plugins/is-root/) and [getting started guide](https://capgo.app/docs/plugins/is-root/getting-started/) on the Capgo docs.
 
-## Compatibility
+<a id="compatibility"></a>
+## Capacitor version compatibility
+
+If you are on Capacitor 8, see [Migrating from v8 to v9](#migrating-from-v8-to-v9) before upgrading.
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
@@ -139,20 +145,8 @@ The most complete doc is available here: [capgo.app/docs/plugins/is-root/](https
 
 > **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (e.g., plugin v9 for Capacitor 9). Only the latest major version is actively maintained.
 
-## Migrating from v8 to v9
-
-v9 of `@capgo/capacitor-is-root` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
-
-```bash
-npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-is-root@^9.0.0
-npx cap sync
-```
-
-Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
-
-No plugin API was removed: the JavaScript API of v9 is the same as v8.
-
-## Install
+<a id="install"></a>
+## Install the Capacitor Root Detection plugin
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
 
@@ -197,6 +191,20 @@ No configuration is required. Optionally, the plugin can also detect a jailbreak
 
 Schemes that are not declared are ignored. The other checks (files of rootful and rootless jailbreaks, sandbox integrity, injected libraries) do not need this setting.
 
+<a id="migrating-from-v8-to-v9"></a>
+## Migrating from v8 to v9
+
+v9 of `@capgo/capacitor-is-root` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+
+```bash
+npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capacitor/ios@^9.0.0 @capacitor/android@^9.0.0 @capgo/capacitor-is-root@^9.0.0
+npx cap sync
+```
+
+Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
+
+No plugin API was removed: the JavaScript API of v9 is the same as v8.
+
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -207,7 +215,8 @@ Schemes that are not declared are ignored. The other checks (files of rootful an
 
 <!-- capgo-related-plugins:end -->
 
-## API
+<a id="api"></a>
+## Capacitor Root Detection plugin API
 
 <docgen-index>
 
